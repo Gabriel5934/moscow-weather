@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts"],"version":"6.0.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/types.ts","./src/api/utils.ts","./src/hooks/useweather.ts","./src/lib/temperaturealert.test.ts","./src/lib/temperaturealert.ts"],"version":"6.0.3"}
